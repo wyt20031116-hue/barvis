@@ -1,0 +1,10 @@
+utils::globalVariables(c(
+  "prob",
+  "rank_factor",
+  "treatment",
+  "treatment_pos",
+  "x",
+  "xend",
+  "y",
+  "yend"
+))

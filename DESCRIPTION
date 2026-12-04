@@ -1,0 +1,32 @@
+Package: barvis
+Type: Package
+Title: Bar-Based Visualizations of Treatment Ranking Probabilities
+Version: 0.0.0.9000
+Authors@R: c(
+    person(
+      "Yutong", "Wu",
+      email = "y86wu@uwaterloo.ca",
+      role = c("aut", "cre")
+    ),
+    person(
+      "Audrey", "Béliveau",
+      role = "aut"
+    ),
+    person(
+      "Matthias", "Schonlau",
+      role = "aut"
+    )
+  )
+Description: Provides bar-based ridgeline plots, violin plots,
+    rankograms, and stacked bar charts for visualizing
+    treatment ranking probabilities in network meta-analysis.
+    The plotting functions are built using the grammar of
+    graphics and allow users to customize treatment order,
+    spacing, colors, and treatment labels.
+License: What license is it under?
+Imports:
+    ggplot2 (>= 4.0.0),
+    grid,
+    Polychrome
+Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
