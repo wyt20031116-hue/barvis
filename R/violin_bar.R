@@ -179,8 +179,8 @@ violin_bar <- function(
 
   if (!is.null(arrows)) {
 
-    major_pair <- arrows$major_pair
-    minor_pair <- arrows$minor_pair
+    major_pair <- 1L
+    minor_pair <- min(2L, J - 1L)
 
     arrow_y <- J + 0.65
     label_y <- J + 0.85
@@ -221,7 +221,7 @@ violin_bar <- function(
     if (J >= 3L) {
 
       minor_x <- centers[minor_pair] +
-        c(4, 5) * guides$step
+        c(2, 3) * guides$step
 
       minor <- data.frame(
         x = minor_x + c(-3, 3) * guides$step,

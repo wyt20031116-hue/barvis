@@ -210,7 +210,7 @@ prepare_guides <- function(spacing, type) {
   )
 
   # Fixed number of guides
-  n_guides <- if (type == "ridge") 4L else 9L
+  n_guides <- 4L
 
   # Calculate guide spacing
   step <- spacing / (n_guides + 1L)

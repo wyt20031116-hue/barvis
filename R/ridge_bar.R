@@ -162,8 +162,8 @@ ridge_bar <- function(
 
   if (!is.null(arrows)) {
 
-    major_pair <- arrows$major_pair
-    minor_pair <- arrows$minor_pair
+    major_pair <- J - 1L
+    minor_pair <- max(1L, J - 2L)
 
     arrow_x <- J + 0.63
     label_x <- arrow_x + 0.17
